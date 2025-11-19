@@ -1,0 +1,65 @@
+# SIMPLE SETUP - Just Copy & Paste Commands
+
+## FRONTEND SETUP - Run these commands in order:
+
+```bash
+# 1. Navigate to frontend folder
+cd c:\Users\amit\Desktop\projects\Json-to-toon\frontend
+
+# 2. Install dependencies (takes 2-5 minutes)
+npm install
+
+# 3. Start the app
+npm start
+```
+
+The app will open at: **http://localhost:3000**
+
+---
+
+## BACKEND SETUP - Run in a separate terminal:
+
+```bash
+# 1. Navigate to backend folder
+cd c:\Users\amit\Desktop\projects\Json-to-toon\backend
+
+# 2. Create virtual environment
+python -m venv venv
+
+# 3. Activate virtual environment (Windows)
+venv\Scripts\activate
+
+# 4. Install dependencies
+pip install -r requirements.txt
+
+# 5. Start the server
+python main.py
+```
+
+The API will be at: **http://localhost:8000**
+Swagger UI: **http://localhost:8000/docs**
+
+---
+
+## THAT'S IT!
+
+Once both are running:
+- Open http://localhost:3000 in your browser
+- Paste JSON on the left
+- Click Convert
+- See TOON on the right
+- Click Copy to copy the result
+
+---
+
+## If npm install fails:
+
+Try this:
+```bash
+cd c:\Users\amit\Desktop\projects\Json-to-toon\frontend
+npm cache clean --force
+rm -r node_modules (or delete node_modules folder manually)
+npm install --legacy-peer-deps
+```
+
+Then: `npm start`
